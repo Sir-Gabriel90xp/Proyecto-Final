@@ -1,0 +1,18 @@
+# Compiled Java files
+bin/
+*.class
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.jar
+!lib/*.jar
